@@ -1,0 +1,19 @@
+# File biên dịch (run.bat / run.sh tự tạo lại)
+out/
+
+# Dữ liệu cửa hàng: đơn hàng có tên, số điện thoại, địa chỉ khách
+data/
+
+# Ảnh do quản trị viên tải lên khi chạy
+public/img/u*
+
+# Log lỗi của Java, file tạm
+hs_err_pid*.log
+*.tmp
+
+# IDE / hệ điều hành
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
