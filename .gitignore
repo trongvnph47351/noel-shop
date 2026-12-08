@@ -17,3 +17,6 @@ hs_err_pid*.log
 *.iml
 .DS_Store
 Thumbs.db
+
+# Ghi chú riêng, không đưa lên GitHub
+README.md
